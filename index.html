@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>World Time – IANA Time Zones</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark">
+
+<div class="container">
+  <h1>🌍 World Time (IANA Standard)</h1>
+
+  <div class="controls">
+    <button id="formatBtn">Switch to 24H</button>
+    <button id="themeBtn">🌙 Dark Mode</button>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>🇰🇭 Cambodia</h2>
+      <p class="tz">Asia/Phnom_Penh</p>
+      <div class="time" id="kh"></div>
+    </div>
+
+    <div class="card">
+      <h2>🇯🇵 Japan</h2>
+      <p class="tz">Asia/Tokyo</p>
+      <div class="time" id="jp"></div>
+    </div>
+
+    <div class="card">
+      <h2>🇬🇧 UK</h2>
+      <p class="tz">Europe/London</p>
+      <div class="time" id="uk"></div>
+    </div>
+
+    <div class="card">
+      <h2>🇺🇸 USA</h2>
+      <p class="tz">America/New_York</p>
+      <div class="time" id="us"></div>
+    </div>
+  </div>
+
+ <footer>
+  © <span id="year"></span> Code Slaver. All rights reserved.
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
